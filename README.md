@@ -25,7 +25,7 @@ First, make sure you have Rust installed. If you don't have Rust, install it fro
 Then clone the repository and build:
 
 ```bash
-git clone https://github.com/rustvu-2025f/project-gabrield2731.git
+git clone https://github.com/gabrield2731/snek-rs.git
 cd project-gabrield2731
 cargo build --release
 ```
